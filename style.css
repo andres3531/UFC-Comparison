@@ -27,6 +27,11 @@ body{
     color: white;
     font-size : 20px;
 }
+#displayingInformation ul, #displayingInformationTwo ul {
+    text-align: left;
+    display: inline-block;
+}
+
 img{
     width: 225px;
 }

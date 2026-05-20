@@ -19,6 +19,63 @@ async function getFighters(){
     //otherwise wait for the data and then return it as an actual js objects because .json is just a string
 }
 
+function findFightersByName(fighters, fighterName){
+    return fighters.find(fighter =>
+        fighter.name.toLowerCase() === fighterName.toLowerCase()
+    );
+}
+
+function displayPreviousFights(fighter){
+    return fighter.previousFights.map(fight => {
+        return `
+            <li>
+                ${fight.result} vs ${fight.opponent} by ${fight.method}
+                - Round ${fight.round}, ${fight.time}
+            </li>
+        `;
+    }).join("");
+}
+
+function displayFirstFighterInformation(fighter){
+    let previousFights = displayPreviousFights(fighter);
+
+    resultsOne.innerHTML = `
+        Name: ${fighter.name}<br>
+        <img src="${fighter.image}" alt="${fighter.name}"><br>
+        Record: ${fighter.record}<br>
+        Age: ${fighter.age}<br>
+        Height: ${fighter.height}<br>
+        Weight: ${fighter.weight}<br>
+        Reach: ${fighter.reach}<br>
+        Stance: ${fighter.stance}<br>
+        Strengths: ${fighter.strengths.join(", ")}<br>
+        Going To Fight: ${fighter.nextFight} <br>
+        Weight Class: ${fighter.weightClass}<br>
+        Weaknesses: ${fighter.weaknesses.join(", ")}<br>
+        <h3>Previous Fights</h3>
+        <ul>
+            ${previousFights}
+        </ul>
+    `;
+}
+
+function displaySecondFighterInformation(fighter){
+    resultsTwo.innerHTML = `
+        Name: ${fighter.name}<br>
+        <img src="${fighter.image}" alt="${fighter.name}"><br>
+        Record: ${fighter.record}<br>
+        Age: ${fighter.age}<br>
+        Height: ${fighter.height}<br>
+        Weight: ${fighter.weight}<br>
+        Reach: ${fighter.reach}<br>
+        Stance: ${fighter.stance}<br>
+        Strengths: ${fighter.strengths.join(", ")}<br>
+        Going To Fight: ${fighter.nextFight}
+    `;
+}
+
+
+//the "main" function
 async function firstFighter() {
     resultsError.textContent = "";
 
@@ -31,73 +88,40 @@ async function firstFighter() {
 
     const fighters = await getFighters();
 
-    const fighterFound = fighters.find(fighter =>
-        fighter.name.toLowerCase() === firstFighterText.toLowerCase()
-    );
+    const fighterFound = findFightersByName(fighters,firstFighterText);
 
     if (!fighterFound) {
         resultsError.textContent = "Fighter not found.";
         resultsOne.innerHTML = "";
         return;
     }
-
-    resultsOne.innerHTML = `
-        Name: ${fighterFound.name}<br>
-        <img src="${fighterFound.image}" alt="${fighterFound.name}"><br>
-        Record: ${fighterFound.record}<br>
-        Age: ${fighterFound.age}<br>
-        Height: ${fighterFound.height}<br>
-        Weight: ${fighterFound.weight}<br>
-        Reach: ${fighterFound.reach}<br>
-        Stance: ${fighterFound.stance}<br>
-        Strengths: ${fighterFound.strengths.join(", ")}<br>
-        Going To Fight: ${fighterFound.nextFight}
-    `;
+    displayFirstFighterInformation(fighterFound);
 }
 
 
 
+async function secondFighter() {
+    resultsError.textContent = "";
 
-// function firstFighter(){
-//     resultsError.textContent = "";
-//     let firstFighterText = document.getElementById("firstFighter").value;
-//     if (firstFighterText === "") resultsError.textContent = "Please enter a fighter's name.";
-//     fighters.forEach(fighter => {
-//         if (fighter.name.toLowerCase() === firstFighterText.toLowerCase()) resultsOne.innerHTML =
-//             `Name: ${fighter.name}<br>
-//             <img src =${fighter.image} alt=""><br>
-//             Record: ${fighter.record}<br>
-//             Age: ${fighter.age}<br>
-//             Height: ${fighter.height}<br>
-//             Weight: ${fighter.weight}<br>
-//             Reach: ${fighter.reach}<br>
-//             Strengths: ${fighter.strengths}<br>
-//             Previous Fights: ${fighter.previousFight}<br>
-//             Going To Fight: ${fighter.goingToFight}
-//               `;
-//     })
-// }
-//
-// function secondFighter(){
-//     let secondFighterText = document.getElementById("secondFighter").value;
-//     if (secondFighterText === "") resultsError.textContent = "Please enter a fighter's name.";
-//     fighters.forEach(fighter => {
-//         if (fighter.name.toLowerCase() === secondFighterText.toLowerCase()) resultsTwo.innerHTML =
-//             `Name: ${fighter.name}<br>
-//             <img src =${fighter.image} alt=""><br>
-//             Record: ${fighter.record}<br>
-//             Age: ${fighter.age}<br>
-//             Height: ${fighter.height}<br>
-//             Weight: ${fighter.weight}<br>
-//             Reach: ${fighter.reach}<br>
-//             Strengths: ${fighter.strengths}<br>
-//             Previous Fights: ${fighter.previousFight}<br>
-//             Going To Fight: ${fighter.goingToFight}
-//               `;
-//     })
-// }
+    const secondFighterText = document.getElementById("secondFighter").value.trim();
 
+    if (secondFighterText === "") {
+        resultsError.textContent = "Please enter a fighter's name.";
+        return;
+    }
+
+    const fighters = await getFighters();
+
+    const fighterFound = findFightersByName(fighters,secondFighterText);
+
+    if (!fighterFound) {
+        resultsError.textContent = "Fighter not found.";
+        resultsTwo.innerHTML = "";
+        return;
+    }
+    displaySecondFighterInformation(fighterFound);
+}
 
 
 theButton.addEventListener("click",firstFighter);
-// theButtonTwo.addEventListener("click",secondFighter);
+theButtonTwo.addEventListener("click",secondFighter);

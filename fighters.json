@@ -2,25 +2,778 @@
   {
     "name": "Joshua Van",
     "image": "imgs/joshuaVan.png",
-    "record": "25-1-0",
-    "age": 32,
+    "record": "12-2-0",
+    "age": 24,
+    "height": 65,
+    "weight": 125,
+    "reach": 65,
+    "stance": "Orthodox",
+    "weightClass": "Flyweight",
+    "strengths": ["Speed", "Boxing", "Pressure", "Cardio"],
+    "weaknesses": ["Reach disadvantage", "Can get hit entering range"],
+    "nextFight": "Tatsuro Taira",
+    "previousFights": [
+      {
+        "opponent": "Brandon Royval",
+        "result": "Loss",
+        "method": "Decision",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Felipe Bunes",
+        "result": "Win",
+        "method": "KO/TKO",
+        "round": 2,
+        "time": "4:31"
+      },
+      {
+        "opponent": "Kevin Borjas",
+        "result": "Win",
+        "method": "Decision",
+        "round": 3,
+        "time": "5:00"
+      }
+    ]
+  },
+  {
+    "name": "Tatsuro Taira",
+    "image": "imgs/tatsuroTaira.png",
+    "record": "16-1-0",
+    "age": 25,
+    "height": 67,
+    "weight": 125,
+    "reach": 70,
+    "stance": "Orthodox",
+    "weightClass": "Flyweight",
+    "strengths": ["Grappling", "Back control", "Submissions", "Scrambles"],
+    "weaknesses": ["Striking defense", "Power punchers"],
+    "nextFight": "Joshua Van",
+    "previousFights": [
+      {
+        "opponent": "Brandon Moreno",
+        "result": "Loss",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Alex Perez",
+        "result": "Win",
+        "method": "TKO",
+        "round": 2,
+        "time": "2:59"
+      },
+      {
+        "opponent": "Carlos Hernandez",
+        "result": "Win",
+        "method": "Submission",
+        "round": 2,
+        "time": "0:55"
+      }
+    ]
+  },
+  {
+    "name": "Islam Makhachev",
+    "image": "imgs/islamMakhachev.png",
+    "record": "26-1-0",
+    "age": 33,
     "height": 70,
     "weight": 155,
     "reach": 70,
     "stance": "Southpaw",
-    "strengths": ["Wrestling", "Control", "Submissions"],
-    "nextFight": "Justin Gaethje"
+    "weightClass": "Lightweight",
+    "strengths": ["Wrestling", "Top control", "Submissions", "Fight IQ"],
+    "weaknesses": ["Can start slow", "Striking exchanges"],
+    "nextFight": "Arman Tsarukyan",
+    "previousFights": [
+      {
+        "opponent": "Dustin Poirier",
+        "result": "Win",
+        "method": "Submission",
+        "round": 5,
+        "time": "2:42"
+      },
+      {
+        "opponent": "Alexander Volkanovski",
+        "result": "Win",
+        "method": "KO",
+        "round": 1,
+        "time": "3:06"
+      },
+      {
+        "opponent": "Charles Oliveira",
+        "result": "Win",
+        "method": "Submission",
+        "round": 2,
+        "time": "3:16"
+      }
+    ]
   },
   {
     "name": "Charles Oliveira",
-    "image": "imgs/charles.jpg",
-    "record": "34-9-0",
-    "age": 34,
+    "image": "imgs/charlesOliveira.png",
+    "record": "34-10-0",
+    "age": 35,
     "height": 70,
     "weight": 155,
     "reach": 74,
     "stance": "Orthodox",
-    "strengths": ["Submissions", "Aggression", "Finishing"],
-    "nextFight": "Arman Tsarukyan"
+    "weightClass": "Lightweight",
+    "strengths": ["Submissions", "Pressure", "Muay Thai", "Finishing ability"],
+    "weaknesses": ["Gets knocked down", "Defensive wrestling"],
+    "nextFight": "Max Holloway",
+    "previousFights": [
+      {
+        "opponent": "Arman Tsarukyan",
+        "result": "Loss",
+        "method": "Decision",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Beneil Dariush",
+        "result": "Win",
+        "method": "KO/TKO",
+        "round": 1,
+        "time": "4:10"
+      },
+      {
+        "opponent": "Islam Makhachev",
+        "result": "Loss",
+        "method": "Submission",
+        "round": 2,
+        "time": "3:16"
+      }
+    ]
+  },
+  {
+    "name": "Alex Pereira",
+    "image": "imgs/alexPereira.png",
+    "record": "11-2-0",
+    "age": 37,
+    "height": 76,
+    "weight": 205,
+    "reach": 79,
+    "stance": "Orthodox",
+    "weightClass": "Light Heavyweight",
+    "strengths": ["Left hook", "Kickboxing", "Power", "Leg kicks"],
+    "weaknesses": ["Wrestling defense", "Long grappling exchanges"],
+    "nextFight": "Magomed Ankalaev",
+    "previousFights": [
+      {
+        "opponent": "Jiri Prochazka",
+        "result": "Win",
+        "method": "KO",
+        "round": 2,
+        "time": "0:13"
+      },
+      {
+        "opponent": "Jamahal Hill",
+        "result": "Win",
+        "method": "KO",
+        "round": 1,
+        "time": "3:14"
+      },
+      {
+        "opponent": "Jan Blachowicz",
+        "result": "Win",
+        "method": "Decision",
+        "round": 3,
+        "time": "5:00"
+      }
+    ]
+  },
+  {
+    "name": "Jon Jones",
+    "image": "imgs/jonJones.png",
+    "record": "27-1-0",
+    "age": 37,
+    "height": 76,
+    "weight": 248,
+    "reach": 84,
+    "stance": "Orthodox",
+    "weightClass": "Heavyweight",
+    "strengths": ["Fight IQ", "Wrestling", "Elbows", "Clinch control"],
+    "weaknesses": ["Long layoffs", "Heavyweight speed questions"],
+    "nextFight": "Tom Aspinall",
+    "previousFights": [
+      {
+        "opponent": "Stipe Miocic",
+        "result": "Win",
+        "method": "TKO",
+        "round": 3,
+        "time": "4:29"
+      },
+      {
+        "opponent": "Ciryl Gane",
+        "result": "Win",
+        "method": "Submission",
+        "round": 1,
+        "time": "2:04"
+      },
+      {
+        "opponent": "Dominick Reyes",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      }
+    ]
+  },
+  {
+    "name": "Tom Aspinall",
+    "image": "imgs/tomAspinall.png",
+    "record": "15-3-0",
+    "age": 32,
+    "height": 77,
+    "weight": 256,
+    "reach": 78,
+    "stance": "Orthodox",
+    "weightClass": "Heavyweight",
+    "strengths": ["Speed", "Boxing", "Athleticism", "Submissions"],
+    "weaknesses": ["Championship rounds unknown", "Can be aggressive early"],
+    "nextFight": "Jon Jones",
+    "previousFights": [
+      {
+        "opponent": "Curtis Blaydes",
+        "result": "Win",
+        "method": "KO/TKO",
+        "round": 1,
+        "time": "1:00"
+      },
+      {
+        "opponent": "Sergei Pavlovich",
+        "result": "Win",
+        "method": "KO",
+        "round": 1,
+        "time": "1:09"
+      },
+      {
+        "opponent": "Marcin Tybura",
+        "result": "Win",
+        "method": "TKO",
+        "round": 1,
+        "time": "1:13"
+      }
+    ]
+  },
+  {
+    "name": "Sean O'Malley",
+    "image": "imgs/seanOmalley.png",
+    "record": "18-2-0",
+    "age": 30,
+    "height": 71,
+    "weight": 135,
+    "reach": 72,
+    "stance": "Switch",
+    "weightClass": "Bantamweight",
+    "strengths": ["Accuracy", "Footwork", "Distance control", "Counter striking"],
+    "weaknesses": ["Leg kicks", "Wrestling pressure"],
+    "nextFight": "Merab Dvalishvili",
+    "previousFights": [
+      {
+        "opponent": "Merab Dvalishvili",
+        "result": "Loss",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Marlon Vera",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Aljamain Sterling",
+        "result": "Win",
+        "method": "TKO",
+        "round": 2,
+        "time": "0:51"
+      }
+    ]
+  },
+  {
+    "name": "Merab Dvalishvili",
+    "image": "imgs/merabDvalishvili.png",
+    "record": "18-4-0",
+    "age": 34,
+    "height": 66,
+    "weight": 135,
+    "reach": 68,
+    "stance": "Orthodox",
+    "weightClass": "Bantamweight",
+    "strengths": ["Cardio", "Wrestling pressure", "Pace", "Takedowns"],
+    "weaknesses": ["Finishing ability", "Striking defense"],
+    "nextFight": "Sean O'Malley",
+    "previousFights": [
+      {
+        "opponent": "Sean O'Malley",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Henry Cejudo",
+        "result": "Win",
+        "method": "Decision",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Petr Yan",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      }
+    ]
+  },
+  {
+    "name": "Ilia Topuria",
+    "image": "imgs/iliaTopuria.png",
+    "record": "16-0-0",
+    "age": 28,
+    "height": 67,
+    "weight": 145,
+    "reach": 69,
+    "stance": "Orthodox",
+    "weightClass": "Featherweight",
+    "strengths": ["Boxing", "Power", "Grappling", "Composure"],
+    "weaknesses": ["Five-round pace questions", "Kicking range"],
+    "nextFight": "Alexander Volkanovski",
+    "previousFights": [
+      {
+        "opponent": "Alexander Volkanovski",
+        "result": "Win",
+        "method": "KO",
+        "round": 2,
+        "time": "3:32"
+      },
+      {
+        "opponent": "Josh Emmett",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Bryce Mitchell",
+        "result": "Win",
+        "method": "Submission",
+        "round": 2,
+        "time": "3:10"
+      }
+    ]
+  },
+  {
+    "name": "Alexander Volkanovski",
+    "image": "imgs/alexanderVolkanovski.png",
+    "record": "26-4-0",
+    "age": 36,
+    "height": 66,
+    "weight": 145,
+    "reach": 71,
+    "stance": "Orthodox",
+    "weightClass": "Featherweight",
+    "strengths": ["Fight IQ", "Footwork", "Leg kicks", "Cardio"],
+    "weaknesses": ["Age", "Recent knockout losses"],
+    "nextFight": "Ilia Topuria",
+    "previousFights": [
+      {
+        "opponent": "Ilia Topuria",
+        "result": "Loss",
+        "method": "KO",
+        "round": 2,
+        "time": "3:32"
+      },
+      {
+        "opponent": "Islam Makhachev",
+        "result": "Loss",
+        "method": "KO",
+        "round": 1,
+        "time": "3:06"
+      },
+      {
+        "opponent": "Yair Rodriguez",
+        "result": "Win",
+        "method": "TKO",
+        "round": 3,
+        "time": "4:19"
+      }
+    ]
+  },
+  {
+    "name": "Leon Edwards",
+    "image": "imgs/leonEdwards.png",
+    "record": "22-4-0",
+    "age": 34,
+    "height": 74,
+    "weight": 170,
+    "reach": 74,
+    "stance": "Southpaw",
+    "weightClass": "Welterweight",
+    "strengths": ["Striking defense", "Kicks", "Clinch work", "Composure"],
+    "weaknesses": ["Low volume", "Wrestling pressure"],
+    "nextFight": "Shavkat Rakhmonov",
+    "previousFights": [
+      {
+        "opponent": "Belal Muhammad",
+        "result": "Loss",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Colby Covington",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Kamaru Usman",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      }
+    ]
+  },
+  {
+    "name": "Belal Muhammad",
+    "image": "imgs/belalMuhammad.png",
+    "record": "24-3-0",
+    "age": 37,
+    "height": 71,
+    "weight": 170,
+    "reach": 72,
+    "stance": "Orthodox",
+    "weightClass": "Welterweight",
+    "strengths": ["Wrestling", "Pressure", "Game planning", "Cardio"],
+    "weaknesses": ["Finishing power", "Explosive strikers"],
+    "nextFight": "Shavkat Rakhmonov",
+    "previousFights": [
+      {
+        "opponent": "Leon Edwards",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Gilbert Burns",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Sean Brady",
+        "result": "Win",
+        "method": "TKO",
+        "round": 2,
+        "time": "4:47"
+      }
+    ]
+  },
+  {
+    "name": "Shavkat Rakhmonov",
+    "image": "imgs/shavkatRakhmonov.png",
+    "record": "19-0-0",
+    "age": 31,
+    "height": 73,
+    "weight": 170,
+    "reach": 77,
+    "stance": "Orthodox",
+    "weightClass": "Welterweight",
+    "strengths": ["Finishing", "Grappling", "Clinch", "Killer instinct"],
+    "weaknesses": ["Defensive boxing", "Can accept exchanges"],
+    "nextFight": "Belal Muhammad",
+    "previousFights": [
+      {
+        "opponent": "Ian Machado Garry",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Stephen Thompson",
+        "result": "Win",
+        "method": "Submission",
+        "round": 2,
+        "time": "4:56"
+      },
+      {
+        "opponent": "Geoff Neal",
+        "result": "Win",
+        "method": "Submission",
+        "round": 3,
+        "time": "4:17"
+      }
+    ]
+  },
+  {
+    "name": "Dricus Du Plessis",
+    "image": "imgs/dricusDuPlessis.png",
+    "record": "22-2-0",
+    "age": 32,
+    "height": 73,
+    "weight": 185,
+    "reach": 76,
+    "stance": "Switch",
+    "weightClass": "Middleweight",
+    "strengths": ["Power", "Pressure", "Grappling", "Durability"],
+    "weaknesses": ["Awkward defense", "Can look tired"],
+    "nextFight": "Khamzat Chimaev",
+    "previousFights": [
+      {
+        "opponent": "Sean Strickland",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Israel Adesanya",
+        "result": "Win",
+        "method": "Submission",
+        "round": 4,
+        "time": "3:38"
+      },
+      {
+        "opponent": "Robert Whittaker",
+        "result": "Win",
+        "method": "TKO",
+        "round": 2,
+        "time": "2:23"
+      }
+    ]
+  },
+  {
+    "name": "Khamzat Chimaev",
+    "image": "imgs/khamzatChimaev.png",
+    "record": "14-0-0",
+    "age": 31,
+    "height": 74,
+    "weight": 185,
+    "reach": 75,
+    "stance": "Orthodox",
+    "weightClass": "Middleweight",
+    "strengths": ["Wrestling", "Explosiveness", "Top pressure", "Finishing"],
+    "weaknesses": ["Pacing", "Longer fights"],
+    "nextFight": "Dricus Du Plessis",
+    "previousFights": [
+      {
+        "opponent": "Robert Whittaker",
+        "result": "Win",
+        "method": "Submission",
+        "round": 1,
+        "time": "3:34"
+      },
+      {
+        "opponent": "Kamaru Usman",
+        "result": "Win",
+        "method": "Decision",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Kevin Holland",
+        "result": "Win",
+        "method": "Submission",
+        "round": 1,
+        "time": "2:13"
+      }
+    ]
+  },
+  {
+    "name": "Max Holloway",
+    "image": "imgs/maxHolloway.png",
+    "record": "26-8-0",
+    "age": 33,
+    "height": 71,
+    "weight": 155,
+    "reach": 69,
+    "stance": "Orthodox",
+    "weightClass": "Lightweight",
+    "strengths": ["Volume striking", "Boxing", "Cardio", "Durability"],
+    "weaknesses": ["Wrestling-heavy opponents", "Power punchers"],
+    "nextFight": "Charles Oliveira",
+    "previousFights": [
+      {
+        "opponent": "Justin Gaethje",
+        "result": "Win",
+        "method": "KO",
+        "round": 5,
+        "time": "4:59"
+      },
+      {
+        "opponent": "Chan Sung Jung",
+        "result": "Win",
+        "method": "KO",
+        "round": 3,
+        "time": "0:23"
+      },
+      {
+        "opponent": "Arnold Allen",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      }
+    ]
+  },
+  {
+    "name": "Justin Gaethje",
+    "image": "imgs/justinGaethje.png",
+    "record": "25-5-0",
+    "age": 36,
+    "height": 71,
+    "weight": 155,
+    "reach": 70,
+    "stance": "Orthodox",
+    "weightClass": "Lightweight",
+    "strengths": ["Leg kicks", "Power", "Pressure", "Durability"],
+    "weaknesses": ["Defensive grappling", "Gets drawn into wars"],
+    "nextFight": "Islam Makhachev",
+    "previousFights": [
+      {
+        "opponent": "Max Holloway",
+        "result": "Loss",
+        "method": "KO",
+        "round": 5,
+        "time": "4:59"
+      },
+      {
+        "opponent": "Dustin Poirier",
+        "result": "Win",
+        "method": "KO",
+        "round": 2,
+        "time": "1:00"
+      },
+      {
+        "opponent": "Rafael Fiziev",
+        "result": "Win",
+        "method": "Decision",
+        "round": 3,
+        "time": "5:00"
+      }
+    ]
+  },
+  {
+    "name": "Dustin Poirier",
+    "image": "imgs/dustinPoirier.png",
+    "record": "30-9-0",
+    "age": 36,
+    "height": 69,
+    "weight": 155,
+    "reach": 72,
+    "stance": "Southpaw",
+    "weightClass": "Lightweight",
+    "strengths": ["Boxing", "Power", "Experience", "Scrambles"],
+    "weaknesses": ["Elite wrestlers", "Submission defense"],
+    "nextFight": "Justin Gaethje",
+    "previousFights": [
+      {
+        "opponent": "Islam Makhachev",
+        "result": "Loss",
+        "method": "Submission",
+        "round": 5,
+        "time": "2:42"
+      },
+      {
+        "opponent": "Benoit Saint Denis",
+        "result": "Win",
+        "method": "KO",
+        "round": 2,
+        "time": "2:32"
+      },
+      {
+        "opponent": "Justin Gaethje",
+        "result": "Loss",
+        "method": "KO",
+        "round": 2,
+        "time": "1:00"
+      }
+    ]
+  },
+  {
+    "name": "Zhang Weili",
+    "image": "imgs/zhangWeili.png",
+    "record": "25-3-0",
+    "age": 36,
+    "height": 64,
+    "weight": 115,
+    "reach": 63,
+    "stance": "Orthodox",
+    "weightClass": "Strawweight",
+    "strengths": ["Power", "Wrestling", "Cardio", "Volume"],
+    "weaknesses": ["Range control", "Tall strikers"],
+    "nextFight": "Tatiana Suarez",
+    "previousFights": [
+      {
+        "opponent": "Yan Xiaonan",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Amanda Lemos",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Carla Esparza",
+        "result": "Win",
+        "method": "Submission",
+        "round": 2,
+        "time": "1:05"
+      }
+    ]
+  },
+  {
+    "name": "Valentina Shevchenko",
+    "image": "imgs/valentinaShevchenko.png",
+    "record": "24-4-1",
+    "age": 37,
+    "height": 65,
+    "weight": 125,
+    "reach": 66,
+    "stance": "Southpaw",
+    "weightClass": "Flyweight",
+    "strengths": ["Counter striking", "Kicks", "Experience", "Fight IQ"],
+    "weaknesses": ["Wrestling pressure", "Low volume at times"],
+    "nextFight": "Manon Fiorot",
+    "previousFights": [
+      {
+        "opponent": "Alexa Grasso",
+        "result": "Win",
+        "method": "Decision",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Alexa Grasso",
+        "result": "Draw",
+        "method": "Split Draw",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Alexa Grasso",
+        "result": "Loss",
+        "method": "Submission",
+        "round": 4,
+        "time": "4:34"
+      }
+    ]
   }
 ]
