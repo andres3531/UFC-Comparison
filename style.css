@@ -1,0 +1,43 @@
+.miscText{
+    text-align: center;
+    color: black;
+    font-size: 25px;
+}
+h1{
+    text-align: center;
+}
+body{
+    font-family: Verdana, serif;
+    background-color: darkgrey;
+}
+#resultsError{
+    font-size: 55px;
+    color:red;
+    text-align: center;
+}
+.fighterContainer{
+    background-color: dimgray;
+    display: flex;
+    flex-direction: column;
+    height: 800px;
+    width: 550px;
+}
+#displayingInformation,#displayingInformationTwo{
+    text-align: center;
+    color: white;
+    font-size : 20px;
+}
+img{
+    width: 225px;
+}
+#mainContainer{
+    display: flex;
+    justify-content: space-around;
+}
+#buttonContainer{
+    display: flex;
+    justify-content: space-around;
+}
+#readyButton, #readyButtonTwo{
+    font-size: 30px;
+}

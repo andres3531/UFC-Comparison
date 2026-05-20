@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Joshua Van",
+    "image": "imgs/joshuaVan.png",
+    "record": "25-1-0",
+    "age": 32,
+    "height": 70,
+    "weight": 155,
+    "reach": 70,
+    "stance": "Southpaw",
+    "strengths": ["Wrestling", "Control", "Submissions"],
+    "nextFight": "Justin Gaethje"
+  },
+  {
+    "name": "Charles Oliveira",
+    "image": "imgs/charles.jpg",
+    "record": "34-9-0",
+    "age": 34,
+    "height": 70,
+    "weight": 155,
+    "reach": 74,
+    "stance": "Orthodox",
+    "strengths": ["Submissions", "Aggression", "Finishing"],
+    "nextFight": "Arman Tsarukyan"
+  }
+]
